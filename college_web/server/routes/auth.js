@@ -60,7 +60,11 @@ router.post('/login', async (req, res) => {
         const token = jwt.sign(
             { id: user.id, role: user.role, first_login: user.first_login },
             process.env.JWT_SECRET,
+<<<<<<< HEAD
             { expiresIn: '24h' }
+=======
+            { expiresIn: '30d' }
+>>>>>>> friend/main
         );
 
         // Fetch Name
